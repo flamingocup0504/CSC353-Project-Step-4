@@ -1,0 +1,276 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Mick's Mechanical Keyboard",
+      "price": 95,
+      "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=500",
+      "description": "Premium tactile switches with customizable RGB lighting. Perfect for long coding sessions at St. Joe's.",
+      "deliveryDate": "Thursday, April 30",
+      "reviews": [
+        {
+          "user": "TechGuru",
+          "rating": 5,
+          "comment": "Best switches I've ever used!"
+        },
+        {
+          "user": "Mickey",
+          "rating": 4,
+          "comment": "Great for typing up labs."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Pro Gaming Mouse",
+      "price": 49.99,
+      "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500",
+      "description": "High DPI precision sensor with ergonomic thumb rest.",
+      "deliveryDate": "Friday, May 1",
+      "reviews": [
+        {
+          "user": "GamerX",
+          "rating": 5,
+          "comment": "The latency is non-existent."
+        },
+        {
+          "user": "CasualUser",
+          "rating": 3,
+          "comment": "A bit too light for my taste."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Aluminum Laptop Stand",
+      "price": 29.99,
+      "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=500",
+      "description": "Improve your posture and cooling with this sleek stand.",
+      "deliveryDate": "Monday, May 4",
+      "reviews": [
+        {
+          "user": "WFH_Pro",
+          "rating": 5,
+          "comment": "Saves my neck during long shifts."
+        },
+        {
+          "user": "Student27",
+          "rating": 4,
+          "comment": "Solid build quality."
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Ultra-Wide Monitor",
+      "price": 349.99,
+      "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=500",
+      "description": "34-inch curved display for ultimate productivity.",
+      "deliveryDate": "Tuesday, May 5",
+      "reviews": [
+        {
+          "user": "DevMaster",
+          "rating": 5,
+          "comment": "So much screen real estate!"
+        },
+        {
+          "user": "CinemaFan",
+          "rating": 4,
+          "comment": "Great colors."
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Noise Cancelling Headphones",
+      "price": 199.99,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",
+      "description": "Immersive sound with industry-leading noise cancellation.",
+      "deliveryDate": "Wednesday, May 6",
+      "reviews": [
+        {
+          "user": "Traveler99",
+          "rating": 5,
+          "comment": "Essential for long flights."
+        },
+        {
+          "user": "AudioPhil",
+          "rating": 4,
+          "comment": "Good ANC, slightly heavy."
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Smart Fitness Watch",
+      "price": 129,
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500",
+      "description": "Track your workouts, heart rate, and sleep patterns.",
+      "deliveryDate": "Monday, May 4",
+      "reviews": [
+        {
+          "user": "ActiveLife",
+          "rating": 4,
+          "comment": "Battery lasts all week."
+        },
+        {
+          "user": "Runner30",
+          "rating": 5,
+          "comment": "GPS is very accurate."
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Portable Power Bank",
+      "price": 39.95,
+      "image": "https://images.unsplash.com/photo-1609091839311-d536819bc1b8?w=500",
+      "description": "20,000mAh capacity to keep your devices charged on the go.",
+      "deliveryDate": "Thursday, April 30",
+      "reviews": [
+        {
+          "user": "PowerUser",
+          "rating": 5,
+          "comment": "Charges my phone 4 times over!"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "LED Desk Lamp",
+      "price": 24.99,
+      "image": "https://images.unsplash.com/photo-1534073828943-f801091bb18c?w=500",
+      "description": "Adjustable brightness and color temperature for late-night coding.",
+      "deliveryDate": "Friday, May 1",
+      "reviews": [
+        {
+          "user": "NightOwl",
+          "rating": 5,
+          "comment": "The warm light setting is perfect for reading."
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Wireless Charging Pad",
+      "price": 19.99,
+      "image": "https://images.unsplash.com/photo-1586810165616-94c631fc2f79?w=500",
+      "description": "Fast charging for all Qi-enabled smartphones.",
+      "deliveryDate": "Monday, May 4",
+      "reviews": [
+        {
+          "user": "GadgetGeek",
+          "rating": 3,
+          "comment": "Works well, but picky about phone placement."
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Ergonomic Office Chair",
+      "price": 259,
+      "image": "https://images.unsplash.com/photo-1505797149-43b00fe3ee2e?w=500",
+      "description": "Lumbar support and breathable mesh for all-day comfort.",
+      "deliveryDate": "Wednesday, May 6",
+      "reviews": [
+        {
+          "user": "OfficeKing",
+          "rating": 5,
+          "comment": "Finally, my back doesn't hurt after 8 hours."
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "4K Web Cam",
+      "price": 79.99,
+      "image": "https://images.unsplash.com/photo-1626125345510-4603468eedfb?w=500",
+      "description": "Crystal clear video for meetings and streaming.",
+      "deliveryDate": "Thursday, April 30",
+      "reviews": [
+        {
+          "user": "StreamerBoi",
+          "rating": 4,
+          "comment": "Solid quality for the price."
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Minimalist Desk Pad",
+      "price": 22,
+      "image": "https://images.unsplash.com/photo-1616627544434-111ba23b2c5e?w=500",
+      "description": "Felt surface to protect your desk and improve mouse glide.",
+      "deliveryDate": "Friday, May 1",
+      "reviews": [
+        {
+          "user": "Minimalist",
+          "rating": 5,
+          "comment": "Looks great on my wood desk."
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "name": "External SSD (1TB)",
+      "price": 115,
+      "image": "https://images.unsplash.com/photo-1597740985671-2a8a3b80502e?w=500",
+      "description": "Lightning-fast data transfer in a pocket-sized design.",
+      "deliveryDate": "Tuesday, May 5",
+      "reviews": [
+        {
+          "user": "VideoEd",
+          "rating": 5,
+          "comment": "Insanely fast for 4K editing."
+        }
+      ]
+    }
+  ],
+  "cart": [
+    {
+      "id": "5uaa8dAcHZM",
+      "name": "Pro Gaming Mouse",
+      "price": 49.99,
+      "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500",
+      "description": "High DPI precision sensor with ergonomic thumb rest.",
+      "deliveryDate": "Friday, May 1",
+      "reviews": [
+        {
+          "user": "GamerX",
+          "rating": 5,
+          "comment": "The latency is non-existent."
+        },
+        {
+          "user": "CasualUser",
+          "rating": 3,
+          "comment": "A bit too light for my taste."
+        }
+      ],
+      "productId": "2",
+      "quantity": 5
+    },
+    {
+      "id": "BnCwLLWc8-c",
+      "name": "Aluminum Laptop Stand",
+      "price": 29.99,
+      "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=500",
+      "description": "Improve your posture and cooling with this sleek stand.",
+      "deliveryDate": "Monday, May 4",
+      "reviews": [
+        {
+          "user": "WFH_Pro",
+          "rating": 5,
+          "comment": "Saves my neck during long shifts."
+        },
+        {
+          "user": "Student27",
+          "rating": 4,
+          "comment": "Solid build quality."
+        }
+      ],
+      "productId": "3",
+      "quantity": 1
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
